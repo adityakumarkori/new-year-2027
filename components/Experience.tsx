@@ -134,13 +134,18 @@ export default function Experience() {
             className="flex items-center gap-3"
             aria-label="Back to the beginning"
           >
-            <span className="flex h-8 w-8 items-center justify-center rounded-full border border-amber-300/50 text-amber-300">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-amber-300/60 bg-amber-400/10 text-amber-300 shadow-[0_0_18px_rgba(212,175,55,0.35)] ring-1 ring-amber-200/20">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6L12 0z" />
               </svg>
             </span>
-            <span className="font-display text-base tracking-[0.22em] text-amber-100 sm:text-lg sm:tracking-[0.35em]">
-              MMXXVII
+            <span className="flex flex-col leading-none">
+              <span className="gold-text font-display text-base tracking-[0.3em] sm:text-lg sm:tracking-[0.35em]">
+                MMXXVII
+              </span>
+              <span className="mt-1 text-[8px] font-semibold uppercase tracking-[0.5em] text-amber-200/80">
+                New Year
+              </span>
             </span>
           </a>
 

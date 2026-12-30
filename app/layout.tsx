@@ -16,7 +16,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Happy New Year 2027 — A New Beginning Awaits",
+  title: "MMXXVII — Happy New Year 2027",
   description:
     "A cinematic, scroll-driven 3D celebration. Unbox a cardboard parcel and reveal a golden 2027.",
 };
