@@ -1,0 +1,55 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js / build output
+.next/
+out/
+build/
+dist/
+
+# production / misc
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.turbo/
+
+# testing / coverage
+coverage/
+*.lcov
+
+# local env files
+.env*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# temp / local artifacts
+*.pid
+*.seed
+*.tgz
+.cache/
+tmp/
+temp/
